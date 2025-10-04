@@ -77,8 +77,8 @@ pip install numpy matplotlib jupyter
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone https://github.com/Greesan/RL_agent_env_factory.git
+cd RL_agent_env_factory
 ```
 
 2. Install dependencies:
