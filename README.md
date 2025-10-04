@@ -273,10 +273,6 @@ for explore_name, explore_params in strategies:
 
 **Intelligent Parameter Management**: `get_params()` returns only relevant parameters based on algorithm/exploration combination.
 
-## License
-
-This project is part of the Reinforcement Learning Specialization (University of Alberta) coursework.
-
 ## Acknowledgments
 
-Developed as part of the "Sample-based Learning Methods" course focusing on TD learning and Q-learning algorithms.
+Been working based off Sutton and Barto with some vibe coding. The majority of this readme was Claude at work.
