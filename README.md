@@ -219,7 +219,7 @@ Where `decay_rate` is automatically calculated to reach `epsilon_end` by the fin
 
 ## GridWorld Environment
 
-![Project Slideshow](https://github.com/Greesan/RL_agent_env_factory/images/out.gif)
+![Project Slideshow](images/episodes.gif)
 ```
 ┌─────┬─────┬─────┬─────┐
 │  0  │  1  │  2  │  3  │
