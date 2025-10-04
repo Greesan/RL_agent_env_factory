@@ -220,24 +220,13 @@ Where `decay_rate` is automatically calculated to reach `epsilon_end` by the fin
 ## GridWorld Environment
 
 ![Project Slideshow](images/episodes.gif)
-```
-┌─────┬─────┬─────┬─────┐
-│  0  │  1  │  2  │  3  │
-├─────┼─────┼─────┼─────┤
-│  4  │  5  │  6  │  7  │
-├─────┼─────┼─────┼─────┤
-│  8  │  9  │ 10  │ 11  │
-├─────┼─────┼─────┼─────┤
-│ 12  │ 13  │ 14  │ 15★ │
-└─────┴─────┴─────┴─────┘
-```
 
-- **Grid**: 4×4 states
+- **Grid**: 10×10 states
 - **Actions**: Up, Down, Left, Right (0-3)
-- **Goal**: State 15 (bottom-right) → +10 reward
-- **Cliff**: State 14 → -100 reward
+- **Start state**: top-right
+- **Goal**: bottom-right → +10 reward
 - **Step cost**: -1 per action
-- **Start state**: 0 (top-left)
+
 
 ## Examples
 
